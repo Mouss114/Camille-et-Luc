@@ -147,7 +147,7 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 <p class='lead' style='margin:0 0 14px'>Tapez un prénom pour voir toutes les tâches d’une personne, ou un mot (par exemple « bulles » ou « photobooth ») pour savoir qui s’en occupe.</p>
 <input class='find' id='qq' type='search' placeholder='Un prénom ou une tâche' autocomplete='off' aria-label='Un prénom ou une tâche'>
 <div id='qr' aria-live='polite'></div>
-<div class='blk'><h3>Pour tout le monde</h3><ul class='pl'><li>À la sortie de l’église : restez en retrait et ne passez pas derrière les mariés pendant les photos.</li><li>13 h 00 : photos de groupe, au niveau de l’espace photo (voir l’onglet Groupe photo).</li><li>Vers 14 h 00 : la grande salle est fermée pour le repas, tout le monde reste côté bar. La salle du repas ouvre à 14 h 30 (le plan de table est visible à ce moment-là). Tout le monde à table à 14 h 45.</li></ul></div>
+<div class='blk'><h3>Pour tout le monde</h3><ul class='pl'><li>À la sortie de l’église : restez en retrait et ne passez pas derrière les mariés pendant les photos.</li><li>13 h 00 : photos de groupe, au niveau de l’espace photo (voir l’onglet Groupe photo).</li><li>Vers 14 h 00 : la grande salle est fermée pour le repas, tout le monde reste côté bar. La salle du repas ouvre à 14 h 30. Le plan de table est visible dès 12 h 45. Tout le monde à table à 14 h 45.</li></ul></div>
 <div id='qa'></div>
 </section>
 <section id="infos">
@@ -244,7 +244,7 @@ Object.keys(TB).forEach(function(k){TB[k].split(',').forEach(function(n){var m=n
 r.innerHTML=a.length?a.slice(0,10).join(''):'<div class=nr>Aucun prénom trouvé.</div>'}}
 var MN=[['Entrée','Dos de lieu noir, sauce acidulée<br>et mousseline de carottes à l’orange'],['Plat','Mijoté de porc en effiloché,<br>mousseline de courgette et parmesan<br>et bottereau Andalou'],['Fromage','Plateau de fromages<br>Brie, chèvre, saint-nectaire,<br>fourme d’Ambert, comté'],['Dessert','Chou à la vanille<br>Bouchée bretonne<br>Bouchée poire pécan']];
 function mf(el){el.innerHTML='<div class=menu>'+MN.map(function(m){return '<h3>'+m[0]+'</h3><p>'+m[1]+'</p>'}).join('')+'</div>'}
-var OP={plan:new Date('2026-12-19T14:30:00+01:00'),menu:new Date('2026-12-19T14:45:00+01:00')},RN={plan:pf,menu:mf},HM={plan:'14 h 30',menu:'14 h 45'};
+var OP={plan:new Date('2026-12-19T12:45:00+01:00'),menu:new Date('2026-12-19T14:45:00+01:00')},RN={plan:pf,menu:mf},HM={plan:'12 h 45',menu:'14 h 45'};
 function gates(){['plan','menu'].forEach(function(k){var el=document.getElementById(k+'b'),o=location.hash==='#'+k+'-ouvert'||new Date()>=OP[k];if(el.dataset.s!==String(o)){el.dataset.s=String(o);if(o)RN[k](el);else el.innerHTML='<p class=lead>'+(k==='plan'?'Le plan de table':'Le menu')+' sera visible le 19 décembre, à partir de '+HM[k]+'.</p>'}})}
 addEventListener('hashchange',function(){var a=document.querySelector('nav a[aria-current]');if(a&&a.scrollIntoView)a.scrollIntoView({inline:'center',block:'nearest'});gates()});
 gates();setInterval(gates,15000);
