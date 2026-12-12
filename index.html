@@ -62,10 +62,14 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 .tl small{display:block;color:var(--ink2);font-size:17px}
 @media (prefers-reduced-motion:no-preference){section.on{animation:in .35s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
 .glk{color:var(--ink);text-decoration:none;border-bottom:1px dashed var(--ink2);font-weight:500;font-size:19px}
+.alert-red{margin:14px 0 18px;padding:15px 18px;border:2px solid #ff6b6b;border-radius:16px;background:#8f1d1d;color:#fff;text-align:left;font-size:18px;line-height:1.45;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+.alert-red b{color:#ffe0e0;font-weight:600}
+.forwho{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:99px;font-size:14px;background:rgba(255,255,255,.15);color:var(--ink);border:1px solid rgba(247,245,239,.35);vertical-align:middle}
+.forwho.imp{background:#8f1d1d;border-color:#ff6b6b;color:#fff}
 </style>
 </head>
 <body>
-<nav aria-label="Menu"><a href="#accueil">Accueil</a><a href="#lieux">Lieux</a><a href="#deroule">Déroulé</a><a href="#photos">Groupe photo</a><a href="#plan">Plan de table</a><a href="#menu">Menu</a><a href="#quoi">Qui fait quoi</a><a href="#infos">Infos</a></nav>
+<nav aria-label="Menu"><a href="#accueil">Accueil</a><a href="#vosphotos">Vos photos</a><a href="#photos">Groupe photo</a><a href="#lieux">Lieux</a><a href="#deroule">Déroulé</a><a href="#infos">Infos</a><a href="#plan">Plan de table</a><a href="#menu">Menu</a><a href="#quoi">Qui fait quoi</a></nav>
 <main>
 <section id="accueil">
 <p class="cdt">Rendez-vous dans</p>
@@ -76,14 +80,16 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 <p class="lead">Nous avons l’immense joie de vous convier à notre mariage, à La Romagne (49740). Retrouvez ici toutes les informations utiles pour profiter pleinement de la journée.</p>
 <div class="blk">
 <h3>Les onglets du site</h3>
+<p>Cliquez sur le nom d’un onglet pour y accéder directement.</p>
 <ul class="pl">
-<li><a class="glk" href="#lieux">Lieux</a><small>Carte de La Romagne, adresses et boutons GPS (mairie, église, salle, couchage et parkings).</small></li>
-<li><a class="glk" href="#deroule">Déroulé</a><small>Les horaires des temps forts de la journée, de la mairie au repas.</small></li>
-<li><a class="glk" href="#photos">Groupe photo</a><small>Tapez votre prénom pour savoir dans quels groupes vous êtes attendu, à l’église et à la salle.</small></li>
-<li><a class="glk" href="#plan">Plan de table</a><small>Votre table pour le repas, visible le 19 décembre à partir de 12 h 45.</small></li>
-<li><a class="glk" href="#menu">Menu</a><small>Le détail du repas, visible le 19 décembre à partir de 14 h 45.</small></li>
-<li><a class="glk" href="#quoi">Qui fait quoi</a><small>Recherchez votre prénom ou un mot-clé pour consulter vos tâches et consignes du jour J.</small></li>
-<li><a class="glk" href="#infos">Infos</a><small>Logement à la MFR (recherche de votre chambre), parkings et espaces bébés.</small></li>
+<li><a class="glk" href="#vosphotos">Vos photos</a><span class="forwho">Pour tous</span><small>Le jour J, venez déposer vos photos et vidéos pour nous aider à garder de précieux souvenirs de cette journée.</small></li>
+<li><a class="glk" href="#photos">Groupe photo</a><span class="forwho">Pour tous</span><small>Tapez votre prénom pour savoir dans quels groupes photo vous êtes attendu, à l’église et à la salle.</small></li>
+<li><a class="glk" href="#lieux">Lieux</a><span class="forwho">Pour tous</span><small>Carte de La Romagne, adresses et boutons GPS pour vous rendre à la mairie, à l’église, à l’Espace Galerne, au couchage et aux parkings.</small></li>
+<li><a class="glk" href="#deroule">Déroulé</a><span class="forwho">Pour tous</span><small>Les horaires des grands moments de la journée, de la cérémonie civile jusqu’à l’ouverture de bal.</small></li>
+<li><a class="glk" href="#infos">Infos</a><span class="forwho">Pour tous</span><small>Espaces bébés (change et coin dodo), parkings, et infos couchages MFR (recherche de votre chambre pour ceux qui dorment sur place).</small></li>
+<li><a class="glk" href="#plan">Plan de table</a><span class="forwho">Invités au repas</span><small>Retrouvez votre table pour le repas (visible le 19 décembre à partir de 12 h 45).</small></li>
+<li><a class="glk" href="#menu">Menu</a><span class="forwho">Invités au repas</span><small>Le détail du repas servi à l’Espace Galerne (visible le 19 décembre à partir de 14 h 45).</small></li>
+<li><a class="glk" href="#quoi">Qui fait quoi</a><span class="forwho imp">Avec fiche de tâche uniquement</span><small>Réservé aux personnes ayant reçu une fiche de tâche : tapez votre prénom pour consulter vos consignes du jour J.</small></li>
 </ul>
 </div>
 </section>
@@ -142,6 +148,7 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 <li><svg viewBox="0 0 64 64"><path d="M32 4v10M27 8h10M12 56V34l20-14 20 14v22zM26 56V44a6 6 0 0112 0v12"/></svg><time>11 h 00</time><em>Cérémonie religieuse</em><small><button class="lk" data-k="eglise">Église Saint-Romain</button></small></li>
 <li><svg viewBox="0 0 64 64"><path d="M14 10h16l-3 18a5 5 0 01-10 0zM22 33v18M15 54h14M34 10h16l-3 18a5 5 0 01-10 0zM42 33v18M35 54h14"/></svg><time>12 h 30</time><em>Vin d’honneur</em><small><button class="lk" data-k="galerne">Espace Galerne</button></small></li>
 <li><svg viewBox="0 0 64 64"><path d="M8 46a24 24 0 0148 0zM4 52h56M32 14v-4"/></svg><time>14 h 45</time><em>Repas</em><small style="margin-bottom:4px">Ouverture de la salle à 14 h 30, tout le monde à table à 14 h 45</small><small><button class="lk" data-k="galerne">Espace Galerne</button></small></li>
+<li><svg viewBox="0 0 64 64"><circle cx="20" cy="46" r="7"/><circle cx="44" cy="42" r="7"/><path d="M27 46V18l24-6v30M27 26l24-6"/></svg><time>21 h 00</time><em>Ouverture de bal</em><small><button class="lk" data-k="galerne">Espace Galerne</button></small></li>
 </ul>
 </section>
 <section id="photos">
@@ -157,6 +164,7 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 <section id='plan'><h2>Plan de table</h2><div id='planb'></div></section>
 <section id='menu'><h2>Menu</h2><div id='menub'></div></section>
 <section id='quoi'><h2>Qui fait quoi</h2>
+<div class='alert-red' role='alert'><b>Information importante :</b> cet onglet concerne uniquement les personnes ayant reçu une fiche de tâche. Si vous n’en avez pas reçu, vous n’êtes pas concerné — profitez simplement de la journée !</div>
 <p class='lead' style='margin:0 0 14px'>Tapez un prénom pour voir toutes les tâches d’une personne, ou un mot (par exemple « bulles » ou « quête ») pour savoir qui s’en occupe.</p>
 <input class='find' id='qq' type='search' placeholder='Un prénom ou une tâche' autocomplete='off' aria-label='Un prénom ou une tâche'>
 <div id='qr' aria-live='polite'></div>
@@ -164,13 +172,21 @@ details.g{border:1px solid var(--ink2);border-radius:16px;margin:10px 0;text-ali
 </section>
 <section id="infos">
 <h2>Infos pratiques</h2>
-<div class="blk"><h3>Où dormir</h3><p>Pour les invités qui ont réservé à l’avance : la Maison Familiale Rurale Le Vallon se trouve juste à côté de l’Espace Galerne, à quelques dizaines de mètres de la salle.</p><button class="lk" data-k="couchage">Lancer le GPS vers le lieu de couchage</button><p style="margin:16px 0 8px">Séverine et Karine prennent en charge les logements de la MFR le vendredi, et affichent sur chaque porte le plan de chambre et la feuille des résidents. Avant de quitter votre chambre, contactez-les pour le contrôle de l’état et de la propreté de la chambre.</p><input class="find" id="cq" type="search" placeholder="Ma chambre : votre prénom" autocomplete="off" aria-label="Votre prénom pour trouver votre chambre"><div id="cr" aria-live="polite"></div></div>
+<div class="blk"><h3>Bébés</h3><p>Une pièce est dédiée à servir d’espace de change, avec une table à langer. Vous pourrez y déposer les affaires de bébé qui vous encombrent, pour ne pas être gênés pendant le vin d’honneur et le repas.</p><p>Une petite salle « Coin dodo » est aussi prévue : les parents qui le souhaitent peuvent y installer une nacelle ou un lit parapluie.</p></div>
 <div class="blk"><h3>Où se garer</h3><p>Quatre parkings sont indiqués sur la carte des lieux. Le plus proche de l’Espace Galerne est celui du cimetière.</p>
 <ul class="pl"><li><button class="lk" data-k="cimetiere">Parking cimetière</button><small>16 Rue des Sports, le plus proche de la salle</small><small>Espace Galerne : environ 80 m, 2 minutes à pied</small><small>Mairie et église : environ 300 m, 5 minutes à pied</small></li>
 <li><button class="lk" data-k="ecole">Parking école</button><small>2 Place des Écoliers, le long de la rue de Bel Air</small><small>Mairie et église : environ 100 m, 2 à 3 minutes à pied</small></li>
 <li><button class="lk" data-k="pmairie">Parking mairie</button><small>à proximité de la mairie</small></li>
 <li><button class="lk" data-k="peglise">Parking église</button><small>à proximité de l’église</small></li></ul></div>
-<div class="blk"><h3>Bébés</h3><p>Une pièce est dédiée à servir d’espace de change, avec une table à langer. Vous pourrez y déposer les affaires de bébé qui vous encombrent, pour ne pas être gênés pendant le vin d’honneur et le repas.</p><p>Une petite salle « Coin dodo » est aussi prévue : les parents qui le souhaitent peuvent y installer une nacelle ou un lit parapluie.</p></div>
+<div class="blk"><h3>Où dormir</h3><p>Pour les invités qui ont réservé à l’avance : la Maison Familiale Rurale Le Vallon se trouve juste à côté de l’Espace Galerne, à quelques dizaines de mètres de la salle.</p><p><b>Accès au bâtiment :</b> pour des raisons de sécurité, le bâtiment sera fermé toute la journée. Il sera ouvert sur demande dès que les premiers invités souhaiteront aller se coucher.</p><button class="lk" data-k="couchage">Lancer le GPS vers le lieu de couchage</button><p style="margin:16px 0 8px">Séverine et Karine prennent en charge les logements de la MFR le vendredi, et affichent sur chaque porte le plan de chambre et la feuille des résidents. Avant de quitter votre chambre, contactez-les pour le contrôle de l’état et de la propreté de la chambre.</p><input class="find" id="cq" type="search" placeholder="Ma chambre : votre prénom" autocomplete="off" aria-label="Votre prénom pour trouver votre chambre"><div id="cr" aria-live="polite"></div></div>
+</section>
+<section id="vosphotos">
+<h2>Vos photos</h2>
+<div class="blk">
+<h3>Partagez vos souvenirs</h3>
+<p>Le jour J, venez déposer vos photos et vidéos ici afin de nous aider à garder de précieux souvenirs de cette journée.</p>
+<p style="margin-bottom:0;font-style:italic">L’espace de dépôt sera disponible prochainement.</p>
+</div>
 </section>
 </main>
 <div id="ov" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ovn"><h3 id="ovn"></h3><p id="ova"></p><div class="go" id="ovg"></div><button class="cl" id="ovx">Fermer</button></div></div>
@@ -191,7 +207,7 @@ document.querySelectorAll(".pin,.thumbs button").forEach(function(e){e.classList
 document.getElementById("th").innerHTML=K.map(function(k){return "<button data-k="+k+"><img src='"+P[k].i+"' alt='"+P[k].n+"'>"+P[k].n+"</button>"}).join("");
 document.querySelectorAll(".pin,.thumbs button").forEach(function(e){e.onclick=function(){pick(e.dataset.k)};e.onkeydown=function(v){if(v.key==="Enter"||v.key===" "){v.preventDefault();pick(e.dataset.k)}}});
 pick(cur);
-function view(){var h=(location.hash||"#accueil").slice(1).replace(/-ouvert$/,"");if(!/^(accueil|lieux|deroule|photos|infos|plan|menu|quoi)$/.test(h))h="accueil";
+function view(){var h=(location.hash||"#accueil").slice(1).replace(/-ouvert$/,"");if(!/^(accueil|lieux|deroule|photos|infos|vosphotos|plan|menu|quoi)$/.test(h))h="accueil";
 document.querySelectorAll("section").forEach(function(s){s.classList.toggle("on",s.id===h)});
 document.querySelectorAll("nav a").forEach(function(a){a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+h);if(a.hasAttribute("aria-current"))a.setAttribute("aria-current","page")})}
 addEventListener("hashchange",view);view();
